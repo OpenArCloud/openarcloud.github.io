@@ -986,6 +986,8 @@ a.oarc-project:hover {
 .oarc-project-media--openvps img { object-position: center top; }
 .oarc-project-media--spatialdds img { object-position: center 62%; }
 .oarc-project-media--rml img { object-position: center 60%; }
+.oarc-project-media--owm { background: #000a2a; } /* the image's own background, so the full scene shows uncropped */
+.oarc-project-media--owm img { object-fit: contain; }
 .oarc-project-media--geopose { background: linear-gradient(135deg, rgba(139, 92, 246, 0.08) 0%, rgba(6, 182, 212, 0.08) 100%), #fff; }
 .oarc-project-media--geopose img { object-fit: contain; padding: 8px 0; }
 .oarc-project-media--oscp { background: #fff; }
