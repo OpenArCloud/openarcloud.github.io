@@ -19,7 +19,7 @@ title: Open Spatial Computing Platform
 ## OSCP In Action
 
 <div class="cta-grid">
-    <a href="/oscp/ismar2026/" class="cta-card">
+    <a href="https://medium.com/openarcloud/a-world-first-in-cross-vps-interoperability-open-ar-cloud-demonstrates-the-future-of-the-spatial-7e12baf0fc06" target="_blank" rel="noopener noreferrer" class="cta-card">
         <h3>IEEE ISMAR 2026 Tutorial - Bari (2026)</h3>
         <p>Building Interoperable Location-Based Augmented Reality with the Open AR Cloud</p>
     </a>
